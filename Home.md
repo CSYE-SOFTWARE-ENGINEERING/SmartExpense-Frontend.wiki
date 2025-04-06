@@ -19,19 +19,17 @@ Welcome to the **SmartExpense Frontend** wiki! This document provides a comprehe
 - User authentication and onboarding
 - Dashboard with expense analytics
 - Create, edit, and delete expense entries
-- Chart visualizations (e.g., pie, line charts)
+- Chart visualizations
 - Category-based filtering
-- Light/Dark theme support
 
 ---
 
 ## Tech Stack
 
 - **Frontend Framework:** React
-- **UI Styling:** Tailwind CSS
+- **UI Styling:** CSS
 - **Routing:** React Router
 - **State Management:** React Hooks
-- **API Communication:** Axios
 
 ---
 
